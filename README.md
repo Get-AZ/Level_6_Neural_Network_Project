@@ -2,6 +2,31 @@
 
 # Level 6 — Neural Network Project
 
+## System Architecture
+
+```mermaid
+flowchart TD
+  N1["Bank Marketing data"]
+  N2["Train and evaluation partitions"]
+  N3["Saved preprocessing"]
+  N4["52 transformed features"]
+  N5["Selected Keras model"]
+  N6["Subscription probability"]
+  N7["Decision threshold"]
+  N8["Evaluation reports"]
+  N9["Saved model artifact"]
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+  N5 --> N6
+  N6 --> N7
+  N6 --> N8
+  N5 --> N9
+```
+
+The selected network uses the three hidden layers documented below. The preprocessing artifacts define the model input contract.
+
 ## Bank Marketing Customer Subscription Prediction
 
 An end-to-end neural network binary classification project using the Bank Marketing dataset.
