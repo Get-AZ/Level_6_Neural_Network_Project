@@ -6,26 +6,26 @@
 
 ```mermaid
 flowchart TD
-  N1["Bank Marketing data"]
-  N2["Train and evaluation partitions"]
-  N3["Saved preprocessing"]
-  N4["52 transformed features"]
-  N5["Selected Keras model"]
-  N6["Subscription probability"]
-  N7["Decision threshold"]
-  N8["Evaluation reports"]
-  N9["Saved model artifact"]
+  N1["Bank Marketing features and subscription labels"]
+  N2["Prepare training and evaluation partitions"]
+  N3["Transform numeric and categorical inputs into 52 features"]
+  N4["Train Keras candidates across 108 configurations"]
+  N5["Select the network using validation ROC-AUC"]
+  N6["Generate subscription probabilities"]
+  N7["Compare classification thresholds and report metrics"]
+  N8["Preserve the selected Keras model"]
+  N9["Preserve the preprocessing artifacts and feature order"]
   N1 --> N2
   N2 --> N3
   N3 --> N4
   N4 --> N5
   N5 --> N6
   N6 --> N7
-  N6 --> N8
-  N5 --> N9
+  N5 --> N8
+  N3 --> N9
 ```
 
-The selected network uses the three hidden layers documented below. The preprocessing artifacts define the model input contract.
+The selected network uses hidden layers of 128, 64, and 32 units with 0.30 dropout. Its output is a subscription probability, which can be converted into a class label at a chosen threshold. The release preserves preprocessing artifacts and the feature order needed to reproduce the model input contract.
 
 ## Bank Marketing Customer Subscription Prediction
 
