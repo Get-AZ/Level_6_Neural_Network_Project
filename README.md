@@ -4,20 +4,7 @@
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-  N1["`**Prepare Bank Marketing data for modeling**
-The workflow separates training and evaluation records and transforms the inputs into 52 features.`"]
-  N2["`**Train and compare candidate neural networks**
-The project evaluates 108 Keras configurations and uses validation ROC-AUC to select a model.`"]
-  N3["`**Estimate subscription probabilities**
-The selected neural network produces probabilities for threshold and classification analysis.`"]
-  N4["`**Preserve the inputs and outputs needed for**
-review The release retains the Keras model, preprocessing artifacts, feature order, and evaluation reports.`"]
-  N1 --> N2
-  N2 --> N3
-  N3 --> N4
-```
+![Level 6 Neural Network Project system architecture](docs/readme-system-architecture.svg)
 
 The selected network uses hidden layers of 128, 64, and 32 units with 0.30 dropout. Its output is a subscription probability, which can be converted into a class label at a chosen threshold. The release preserves preprocessing artifacts and the feature order needed to reproduce the model input contract.
 
