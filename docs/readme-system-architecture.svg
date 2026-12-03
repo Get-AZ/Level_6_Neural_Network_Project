@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="415" viewBox="0 0 800 415" role="img" aria-labelledby="title description">
+<title id="title">Level 6 Neural Network Project system architecture</title>
+<desc id="description">Prepare Bank Marketing data for modeling. The workflow separates training and evaluation records and transforms the inputs into 52 features. Train and compare candidate neural networks. The project evaluates 108 Keras configurations and uses validation ROC-AUC to select a model. Estimate subscription probabilities. The selected neural network produces probabilities for threshold and classification analysis. Preserve the inputs and outputs needed for. review The release retains the Keras model, preprocessing artifacts, feature order, and evaluation reports.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L6 3 L0 6 Z" fill="#48617a"/></marker></defs>
+<rect width="800" height="415" fill="#fff"/>
+<path d="M362 88 V114" fill="none" stroke="#48617a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M362 193 V219" fill="none" stroke="#48617a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M362 298 V324" fill="none" stroke="#48617a" stroke-width="2" marker-end="url(#arrow)"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172a3d">
+<rect x="16" y="12" width="692" height="76" rx="8" fill="#f0f6ff" stroke="#7894b0"/><text x="34" y="35" font-weight="700" font-size="17">Prepare Bank Marketing data for modeling</text><text x="34" y="57" font-size="15">The workflow separates training and evaluation records and transforms the inputs</text><text x="34" y="76" font-size="15">into 52 features.</text>
+<rect x="16" y="117" width="692" height="76" rx="8" fill="#f0f6ff" stroke="#7894b0"/><text x="34" y="140" font-weight="700" font-size="17">Train and compare candidate neural networks</text><text x="34" y="162" font-size="15">The project evaluates 108 Keras configurations and uses validation ROC-AUC to</text><text x="34" y="181" font-size="15">select a model.</text>
+<rect x="16" y="222" width="692" height="76" rx="8" fill="#f0f6ff" stroke="#7894b0"/><text x="34" y="245" font-weight="700" font-size="17">Estimate subscription probabilities</text><text x="34" y="267" font-size="15">The selected neural network produces probabilities for threshold and</text><text x="34" y="286" font-size="15">classification analysis.</text>
+<rect x="16" y="327" width="692" height="76" rx="8" fill="#f0f6ff" stroke="#7894b0"/><text x="34" y="350" font-weight="700" font-size="17">Preserve the inputs and outputs needed for</text><text x="34" y="372" font-size="15">review The release retains the Keras model, preprocessing artifacts, feature</text><text x="34" y="391" font-size="15">order, and evaluation reports.</text>
+</g>
+</svg>
