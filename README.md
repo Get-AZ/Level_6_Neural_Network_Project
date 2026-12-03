@@ -6,23 +6,17 @@
 
 ```mermaid
 flowchart TD
-  N1["Bank Marketing features and subscription labels"]
-  N2["Prepare training and evaluation partitions"]
-  N3["Transform numeric and categorical inputs into 52 features"]
-  N4["Train Keras candidates across 108 configurations"]
-  N5["Select the network using validation ROC-AUC"]
-  N6["Generate subscription probabilities"]
-  N7["Compare classification thresholds and report metrics"]
-  N8["Preserve the selected Keras model"]
-  N9["Preserve the preprocessing artifacts and feature order"]
+  N1["`**Prepare Bank Marketing data for modeling**
+The workflow separates training and evaluation records and transforms the inputs into 52 features.`"]
+  N2["`**Train and compare candidate neural networks**
+The project evaluates 108 Keras configurations and uses validation ROC-AUC to select a model.`"]
+  N3["`**Estimate subscription probabilities**
+The selected neural network produces probabilities for threshold and classification analysis.`"]
+  N4["`**Preserve the inputs and outputs needed for**
+review The release retains the Keras model, preprocessing artifacts, feature order, and evaluation reports.`"]
   N1 --> N2
   N2 --> N3
   N3 --> N4
-  N4 --> N5
-  N5 --> N6
-  N6 --> N7
-  N5 --> N8
-  N3 --> N9
 ```
 
 The selected network uses hidden layers of 128, 64, and 32 units with 0.30 dropout. Its output is a subscription probability, which can be converted into a class label at a chosen threshold. The release preserves preprocessing artifacts and the feature order needed to reproduce the model input contract.
